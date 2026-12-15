@@ -15,7 +15,7 @@
 
 <br>
 
-<a href="https://github.com/iTristaoo/multi-tenant-crm"><img src="assets/crm.png" alt="Telas de conversas e de funil do CRM, com dados inventados" width="100%"></a>
+<a href="https://github.com/iTristaoo/multi-tenant-crm"><img src="assets/crm-telas.png" alt="Telas de conversas e de funil do CRM, com dados inventados" width="100%"></a>
 
 <p align="center"><em>O CRM em que trabalho hoje, com dados inventados. Design e desenvolvimento da nossa equipe.<br>Eu cuido do banco, do servidor, das integrações e das telas funcionando.</em></p>
 
