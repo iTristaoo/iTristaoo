@@ -30,7 +30,7 @@ Modem por áudio em Python. Transmite arquivos por uma chamada de voz com FSK e 
 <summary>Outros projetos</summary>
 
 - [meta-capi-whatsapp](https://github.com/iTristaoo/meta-capi-whatsapp): envia agendamentos e vendas para a API de Conversões da Meta
-- [clinic-onboarding-engine](https://github.com/iTristaoo/clinic-onboarding-engine): cria o banco, as credenciais e 13 workflows de um cliente novo com um comando
+- [clinic-onboarding-engine](https://github.com/iTristaoo/clinic-onboarding-engine): cria o banco, as credenciais e 13 workflows de um cliente novo com um comando, e por que hoje eu faria com um SDK em vez de clonar
 - [rag-knowledge-base](https://github.com/iTristaoo/rag-knowledge-base): busca semântica com pgvector
 - [ai-scheduling-tools](https://github.com/iTristaoo/ai-scheduling-tools): ferramentas de agenda usadas pelo agente
 - [ai-followup-automation](https://github.com/iTristaoo/ai-followup-automation): retomada de contatos parados
